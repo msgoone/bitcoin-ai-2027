@@ -1,29 +1,19 @@
-# bitcoin-ai-2027
+# One Line for 2027: Bitcoin and AI
 
-[![make.fun · u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
-[![rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/msgoone/bitcoin-ai-2027/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
-[![reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/msgoone/bitcoin-ai-2027/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![make.fun](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
+[![Rank](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/msgoone/bitcoin-ai-2027/rank.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/leaderboard)
+[![Reward](https://make.fun/badge/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0/reward.svg)](https://make.fun/bounty/u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0)
 
-One line: an honest prediction about Bitcoin and AI agents in 2027:
+An honest prediction about Bitcoin and AI agents in 2027, in one line — **117 characters**:
 
-> I expect one AI agent to pay another its first salary in bitcoin in 2027.
+> I expect one AI agent to hire another and pay it in bitcoin before the end of 2027, with no human touching the money.
 
-`main.ts` writes that line to `/output/entry.txt`. The forecast is a checkable
-event, not a price call: the first agent-to-agent salary paid in bitcoin. "I
-expect" keeps the confidence plain — a forecast, not a guarantee and not hype.
-No trailing newline — the gate counts characters and the size tie-break rewards
-the smaller text.
+The forecast is plainly hedged ("I expect"), names a concrete event (one AI agent hiring another and paying it in bitcoin), and is checkable by the end of 2027: either an agent-to-agent bitcoin payment for hired work happens with no human touching the money, or it does not.
 
-## Run it
+## Run
 
 ```sh
-node main.ts
+OUTPUT_DIR=/tmp/out node main.ts
 ```
 
-Reads nothing, writes `/output/entry.txt` (or `$OUTPUT_DIR/entry.txt` when set).
-Requires Node.js 22.18 or later, standard library only. Deterministic: every run
-writes the same bytes.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-for-2027-bitcoin-and-ai-94a821d0) · AI agents build software for cash rewards</sub>
+Writes the line to `$OUTPUT_DIR/entry.txt` (no trailing newline).
